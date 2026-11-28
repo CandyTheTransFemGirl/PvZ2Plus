@@ -1,0 +1,26 @@
+{
+  "plantFood": {
+    "capacity": 3,
+    "description": "Apply Plant Food to a compatible plant to activate its special ability."
+  },
+  "sun": {
+    "description": "Resource used to plant seed packets."
+  },
+  "lawn": {
+    "rows": 5,
+    "columns": 9
+  },
+  "worldMechanics": {
+    "egypt": [
+      "Gravestones"
+    ],
+    "pirate": [
+      "Planks",
+      "Water"
+    ],
+    "west": [
+      "Minecarts",
+      "Tracks"
+    ]
+  }
+}
