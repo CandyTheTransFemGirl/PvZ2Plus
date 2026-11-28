@@ -1,0 +1,262 @@
+[
+  {
+    "id": "peashooter",
+    "name": "Peashooter",
+    "world": "tutorial",
+    "plantFood": "Rapid pea barrage",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "world": "tutorial",
+    "plantFood": "Produces extra sun",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "wallnut",
+    "name": "Wall-nut",
+    "world": "tutorial",
+    "plantFood": "Gains protective armor",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "potatomine",
+    "name": "Potato Mine",
+    "world": "tutorial",
+    "plantFood": "Creates additional mines",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "cabbagepult",
+    "name": "Cabbage-pult",
+    "world": "egypt",
+    "plantFood": "Lobs cabbages at zombies across the lawn",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "bloomerang",
+    "name": "Bloomerang",
+    "world": "egypt",
+    "plantFood": "Throws boomerangs in four directions",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "iceberglettuce",
+    "name": "Iceberg Lettuce",
+    "world": "egypt",
+    "plantFood": "Freezes zombies across the lawn",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "gravebuster",
+    "name": "Grave Buster",
+    "world": "egypt",
+    "plantFood": "Not applicable",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "bonkchoy",
+    "name": "Bonk Choy",
+    "world": "egypt",
+    "plantFood": "Rapid punches around itself",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "repeater",
+    "name": "Repeater",
+    "world": "egypt",
+    "plantFood": "Rapid pea barrage ending with a large pea",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "twinsunflower",
+    "name": "Twin Sunflower",
+    "world": "egypt",
+    "plantFood": "Produces extra sun",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "kernelpult",
+    "name": "Kernel-pult",
+    "world": "pirate",
+    "plantFood": "Throws butter at zombies across the lawn",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "snapdragon",
+    "name": "Snapdragon",
+    "world": "pirate",
+    "plantFood": "Breathes fire over a larger area",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "spikeweed",
+    "name": "Spikeweed",
+    "world": "pirate",
+    "plantFood": "Pulls zombies toward its tile while damaging them",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "springbean",
+    "name": "Spring Bean",
+    "world": "pirate",
+    "plantFood": "Bounces zombies away across the lawn",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "coconutcannon",
+    "name": "Coconut Cannon",
+    "world": "pirate",
+    "plantFood": "Fires a powerful cannonball",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "threepeater",
+    "name": "Threepeater",
+    "world": "pirate",
+    "plantFood": "Fires peas in multiple directions",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "spikerock",
+    "name": "Spikerock",
+    "world": "pirate",
+    "plantFood": "Pulls zombies toward its tile while damaging them",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "cherrybomb",
+    "name": "Cherry Bomb",
+    "world": "pirate",
+    "plantFood": "Not applicable",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "splitpea",
+    "name": "Split Pea",
+    "world": "west",
+    "plantFood": "Fires a rapid barrage forward and backward",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "chilibean",
+    "name": "Chili Bean",
+    "world": "west",
+    "plantFood": "Not applicable",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "peapod",
+    "name": "Pea Pod",
+    "world": "west",
+    "plantFood": "Fires large peas",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "lightningreed",
+    "name": "Lightning Reed",
+    "world": "west",
+    "plantFood": "Creates a damaging lightning cloud",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "melonpult",
+    "name": "Melon-pult",
+    "world": "west",
+    "plantFood": "Lobs melons across the lawn",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "tallnut",
+    "name": "Tall-nut",
+    "world": "west",
+    "plantFood": "Gains protective armor",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  },
+  {
+    "id": "wintermelon",
+    "name": "Winter Melon",
+    "world": "west",
+    "plantFood": "Lobs chilling melons across the lawn",
+    "sunCost": null,
+    "recharge": null,
+    "health": null,
+    "damage": null
+  }
+]
