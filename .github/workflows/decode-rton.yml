@@ -1,0 +1,46 @@
+name: Decode RTON
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**.RTON'
+      - '**.rton'
+      - '.github/workflows/decode-rton.yml'
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned decoder
+        run: |
+          git clone https://github.com/therealmharc/PVZ2.git /tmp/rton-tool
+          git -C /tmp/rton-tool checkout 5f0e1ba9c38c7b670b3ee002e4980a79923c2342
+      - name: Decode and validate
+        run: |
+          mkdir -p decoded
+          python - <<'PY'
+          import sys, json, pathlib
+          sys.path.insert(0, '/tmp/rton-tool/scripts')
+          from rton_convert import rton_to_json
+          for name in ('PLANTLEVELS', 'LAWNSTRINGS-EN-US'):
+              raw = pathlib.Path(name + '.RTON').read_bytes()
+              if raw[:4] != b'RTON':
+                  raise ValueError(f'{name}: unexpected header {raw[:8].hex()}')
+              data = rton_to_json(raw)
+              out = pathlib.Path('decoded') / (name + '.json')
+              out.write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False), encoding='utf-8')
+              json.loads(out.read_text(encoding='utf-8'))
+              print(name, out.stat().st_size)
+          PY
+      - name: Commit decoded files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add decoded/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Decode original PvZ2 RTON files'
+            git pull --rebase
+            git push
+          fi
