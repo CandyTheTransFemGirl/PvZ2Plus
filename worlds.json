@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tutorial",
+    "name": "Player's House",
+    "plants": [
+      "peashooter",
+      "sunflower",
+      "wallnut",
+      "potatomine"
+    ]
+  },
+  {
+    "id": "egypt",
+    "name": "Ancient Egypt",
+    "plants": [
+      "cabbagepult",
+      "bloomerang",
+      "iceberglettuce",
+      "gravebuster",
+      "bonkchoy",
+      "repeater",
+      "twinsunflower"
+    ]
+  },
+  {
+    "id": "pirate",
+    "name": "Pirate Seas",
+    "plants": [
+      "kernelpult",
+      "snapdragon",
+      "spikeweed",
+      "springbean",
+      "coconutcannon",
+      "threepeater",
+      "spikerock",
+      "cherrybomb"
+    ]
+  },
+  {
+    "id": "west",
+    "name": "Wild West",
+    "plants": [
+      "splitpea",
+      "chilibean",
+      "peapod",
+      "lightningreed",
+      "melonpult",
+      "tallnut",
+      "wintermelon"
+    ]
+  }
+]
