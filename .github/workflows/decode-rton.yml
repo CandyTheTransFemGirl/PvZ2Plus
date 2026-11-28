@@ -23,7 +23,17 @@ jobs:
           python - <<'PY'
           import sys, json, pathlib
           sys.path.insert(0, '/tmp/rton-tool/scripts')
-          from rton_convert import rton_to_json
+          import rton_convert as decoder
+          def varint(buf):
+              return sum((b & 127) << (7*i) for i,b in enumerate(buf))
+          decoder._varint_read = varint
+          def read(data):
+              reader = decoder.RTONReader(data)
+              result = reader._eat_object()
+              if reader._i != len(data)-4:
+                  raise ValueError(f'Incomplete parse: {reader._i} of {len(data)-4}')
+              return result
+          rton_to_json = read
           for name in ('PLANTLEVELS', 'LAWNSTRINGS-EN-US'):
               raw = pathlib.Path(name + '.RTON').read_bytes()
               if raw[:4] != b'RTON':
